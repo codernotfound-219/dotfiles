@@ -152,8 +152,8 @@ rules = [
   { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#f087bd" },
   { mime = "application/{pdf,doc,rtf}", fg = "#5de4c7" },
 
-  { name = "*", fg = "#a6accd" },
-  { name = "*/", fg = "#add7ff" }
+  { url = "*", fg = "#a6accd" },
+  { url = "*/", fg = "#add7ff" }
 ]
 
 # : }}}

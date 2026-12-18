@@ -23,7 +23,7 @@ return {
 
     local faster_confirm = function(opts)
       return function(fallback)
-        if cmp.core.view:visible() or vim.fn.pumvisible() == 1 then
+        if cmp.visible() or vim.fn.pumvisible() == 1 then
           if cmp.confirm(opts) then return end
         end
         fallback()

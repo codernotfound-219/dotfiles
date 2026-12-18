@@ -13,14 +13,16 @@ return {
   config = function()
     require("mason").setup()
     require("mason-lspconfig").setup({
-      automatic_installation = { exclude = { "jdtls" } },
-      exclude = { "jdtls" },
+      automatic_enable = {
+        exclude = { "jdtls", "ts_ls", "rust_analyzer"},
+      },
     })
     require('mason-tool-installer').setup({
       ensure_installed = {
         'jdtls', -- This ensures it gets downloaded to the mason directory
         'lua_ls',
         'clangd',
+        'pyright',
       },
       run_on_start = true,
     })
@@ -57,8 +59,7 @@ return {
       "verible",
       "clangd", -- Important for your C++ algorithms
       "eslint",
-      "ts_ls",
-      "rust_analyzer",
+      "tsc",
       "asm_lsp" -- Explicitly enable asm_lsp after configuring it above
     }
 
